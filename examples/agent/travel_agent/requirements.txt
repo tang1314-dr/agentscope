@@ -1,0 +1,7 @@
+agentscope
+mcp
+dashscope
+openai
+fastapi
+uvicorn
+python-multipart

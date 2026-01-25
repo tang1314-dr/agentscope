@@ -1,0 +1,5 @@
+AgentScope is a developer-centric multi-agent platform.
+Langfuse is an open source LLM engineering platform.
+They can work together to provide a robust agent platform.
+AgentScope handles the agent runtime, memory, and tools.
+Langfuse handles tracing, prompt management, and evaluation.
